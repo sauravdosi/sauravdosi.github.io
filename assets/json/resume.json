@@ -3,10 +3,10 @@
     "name": "Saurav Dosi",
     "label": "AI Researcher and Professional",
     "image": "",
-    "email": "sauravdosi@gmail.com, saurav.dosi@utdallas.edu",
+    "email": "sauravdosi@gmail.com, Saurav.Dosi@utdallas.edu, sdo4011@med.cornell.edu",
     "phone": "+1 (945) 274-3058",
 //    "url": "",
-    "summary": "AI researcher with 3+ years in Computer Vision and NLP, and 1+ year in Robotics research, specializing in innovative solutions in Multimodal AI and Robot Navigation.",
+    "summary": "AI researcher with 3+ years in Computer Vision and NLP, and 1+ year in Robotics and Medical Imaging research, specializing in innovative solutions in Multimodal AI.",
     "location": {
       "address": "2712 Broadway St",
       "postalCode": "CA 94115",
@@ -31,8 +31,7 @@
   "startDate": "2026-01-26",
   "endDate": "Present",
   "summary": "Computer Vision, Diffusion Models, Multimodal Learning for Medical Imaging, Advised by Dr. Amir Goldan.",
-  "highlights": ["Submitted to SNMMI 2026: Title - Low-dose and MRI-less TauPET Screening ; Contribution - Proposed PETDiffuse, a 3D Diffusion model, and TauPETScreener, a weakly supervised 3D ViT framework with a slot attention mechanism. ; Authors - Saurav Dosi, Wanbin Tan, Soroush Shabani Sichani, Xiuyuan Hugh Wang, Jinyi Qi, Gloria Chia-Yi Chiang, and Amir H. Goldan",
-  "In Preparation: Multimodal Diffusion Models for translating Brain Activity Time-series data to PET scans."
+  "highlights": ["In Preparation: Multimodal Diffusion Models for translating Brain Activity Time-series data to PET scans."
   ]
       },
     {
@@ -43,8 +42,8 @@
   "startDate": "2025-07-31",
   "endDate": "2026-01-23",
   "summary": "Computer Vision and Diffusion Models for Medical Imaging, Advised by Dr. Amir Goldan.",
-  "highlights": ["Submitted to SNMMI 2026: Title - D3RecoveryMux, Inter-crystal scatter recovery for TOF-DOI Prism-PET detectors with multiplexed readout using a diffusion model. ; Contribution - Proposed and developed D3RecoveryMux, Diffusion-driven tri-model framework for Inter-crystal Scatter Recovery on Interleaved Multiplexed SiPM patterns in PET. ; Authors - Saurav Dosi, Wanbin Tan, Soroush Shabani Sichani, Yixin Li, Zipai Wang, Eric Petersen, and Amir H. Goldan \n\n ; Title - D3Recovery, Inter-crystal scatter recovery for TOF-DOI Prism-PET scanner using a diffusion model. ; Contribution - Proposed and developed D3Recovery, Diffusion-driven tri-model framework, for Inter-crystal Scatter Recovery in PET. ; Authors - Wanbin Tan, Saurav Dosi, Soroush Shabani Sichani, Yixin Li, Zipai Wang, Eric Petersen, and Amir H. Goldan",
-  "Submitted to Journal of Medical Physics 2026:  Title - Inter-crystal scatter recovery of a light-sharing depth-encoding Prism-PET prototype scanner using a diffusion model. ;  Contribution - Proposed and developed D3Recovery, Diffusion-driven tri-model framework, for Inter-crystal Scatter Recovery in PET. ; Authors - Wanbin Tan, Saurav Dosi, Soroush Shabani Sichani, Yixin Li, Zipai Wang, Eric Petersen, Xinjie Zeng, Jinyi Qi, and Amir H. Goldan"]
+  "highlights": ["Accepted at SNMMI 2026: Title - D3RecoveryMux, Inter-crystal scatter recovery for TOF-DOI Prism-PET detectors with multiplexed readout using a diffusion model (Spotlight). ; Contribution - Proposed and developed D3RecoveryMux, Diffusion-driven tri-model framework for Inter-crystal Scatter Recovery on Interleaved Multiplexed SiPM patterns in PET. ; Authors - Saurav Dosi, Wanbin Tan, Soroush Shabani Sichani, Yixin Li, Zipai Wang, Eric Petersen, and Amir H. Goldan \n\n ; Title - D3Recovery, Inter-crystal scatter recovery for TOF-DOI Prism-PET scanner using a diffusion model (Oral, top 15%). ; Contribution - Proposed and developed D3Recovery, Diffusion-driven tri-model framework, for Inter-crystal Scatter Recovery in PET. ; Authors - Wanbin Tan, Saurav Dosi, Soroush Shabani Sichani, Yixin Li, Zipai Wang, Eric Petersen, and Amir H. Goldan",
+  "Published in Medical Physics, 2026:  Title - Inter-crystal scatter recovery of a light-sharing depth-encoding Prism-PET prototype scanner using a diffusion model. ;  Contribution - Proposed and developed D3Recovery, Diffusion-driven tri-model framework, for Inter-crystal Scatter Recovery in PET. ; Authors - Wanbin Tan, Saurav Dosi, Soroush Shabani Sichani, Yixin Li, Zipai Wang, Eric Petersen, Xinjie Zeng, Jinyi Qi, and Amir H. Goldan"]
       },
     {
   "name": "Boehringer Ingelheim",
@@ -136,12 +135,20 @@
   ],
   "projects": [
     {
+      "name": "Mediffuse: CT ↔\uFE0F MRI Diffusion-Driven Cross-Modal Translation",
+      "summary": "Diffusion-based CT-to-MRI and MRI-to-CT translation in under 6 seconds, built on InstructPix2Pix.",
+      "highlights": [],
+      "startDate": "2025-01-18",
+      "endDate": "2025-05-15",
+      "url": "https://www.sauravdosi.com/projects/1_project/"
+    },
+    {
       "name": "DOG: Dynamic Object Grasping",
       "summary": "Robotic grasping of object moving on 2D Deterministic Path with real-time Recursive Least Squares motion prediction.",
       "highlights": [],
       "startDate": "2024-09-01",
       "endDate": "2024-12-15",
-      "url": "https://www.sauravdosi.com/projects/1_project/"
+      "url": "https://www.sauravdosi.com/projects/2_project/"
     },
     {
       "name": "Intelligent Name Matching",
@@ -189,7 +196,7 @@
       "highlights": [],
       "startDate": "2023-11-24",
       "endDate": "2023-11-25",
-      "url": "https://www.sauravdosi.com/projects/2_project/"
+      "url": "https://www.sauravdosi.com/projects/3_project/"
     },
     {
       "name": "Stair KeyDet: Keypoint Detection",
@@ -333,10 +340,11 @@
       "area": "Computer Science - Intelligent Systems Track",
       "studyType": "Master of Science",
       "startDate": "2023-08-01",
-      "endDate": "2025-12-01 (Expected)",
+      "endDate": "2026-05",
       "score": "3.98",
-      "courses": ["Independent Research", "Artificial Intelligence", "Computer Vision", "Natural Language Processing", "Machine Learning", "Robot Manipulation and Navigation",
-      "Statistics for Data Science"]
+      "courses": ["Independent Research", "Computer Vision (CS 6384)", "Natural Language Processing (CS 6320)",
+                  "Machine Learning (CS 6375)", "Artificial Intelligence (CS 6364)",
+                  "Introduction to Robot Manipulation and Navigation (CS 6301)"]
     },
     {
       "institution": "Indian Institute of Technology Dharwad",
@@ -344,8 +352,8 @@
       "url": "https://www.iitdh.ac.in/",
       "area": "Mechanical Engineering, Minor in Machine Learning",
       "studyType": "Bachelor of Technology",
-      "startDate": "2017-07-01",
-      "endDate": "2021-05-01",
+      "startDate": "2017-07-29",
+      "endDate": "2021-06-07",
       "score": "3.64",
       "courses": ["Thesis Defense", "Deep Learning", "Machine Learning", "Robotics"]
     }
