@@ -1,0 +1,182 @@
+# Content of the Experience page (_pages/experience.md), most recent first.
+#
+# jobs: one card per organisation; several roles there are listed newest first
+#   anchor:  id the logo strip at the top of the page jumps to (see anchor in affiliations.yml)
+#   type:    research or industry, coloured like the logo row on the About page
+#   logo:    file in assets/img/affiliations/ (leave blank to show the initials)
+#   summary: the one line shown on the closed card
+#   outputs: papers and projects that came out of the role, shown as link chips
+#   metrics: impact figures shown as chips, as {value, label}
+#   points:  bullets shown under "Details"; tags: 3 or 4 skills, also under "Details"
+jobs:
+  - anchor: exp-cornell
+    org: Cornell University
+    unit: X-ray and Emission Imaging Lab, Weill Cornell Medicine
+    url: https://radiology.weill.cornell.edu/research/x-ray-emission-imaging-laboratory-xeil
+    logo: wcm.png
+    initials: CU
+    type: research
+    roles:
+      - title: Research Assistant
+        dates: Jan 2026 – Present
+      - title: Volunteer Research Assistant
+        dates: Jul 2025 – Jan 2026
+    summary: Diffusion and flow-matching models for PET imaging and Alzheimer's disease, advised by Dr. Amir H. Goldan.
+    outputs:
+      - name: Tau2Braak
+        venue: arXiv 2026
+        url: https://xeilwcm.github.io/Tau2Braak/
+      - name: D3Recovery
+        venue: Medical Physics 2026
+        url: https://doi.org/10.1002/mp.70661
+      - name: D3Recovery
+        venue: SNMMI 2026 Oral
+        url: https://jnm.snmjournals.org/content/67/supplement_1/261669
+      - name: D3RecoveryMux
+        venue: SNMMI 2026 Spotlight
+        url: https://jnm.snmjournals.org/content/67/supplement_1/261694
+    points:
+      - Built Tau2Braak, which stages Alzheimer's disease from a single Tau-PET scan without an MRI, using discrete flow matching. It reaches 84.9% 7-stage accuracy, on par with the MRI route.
+      - Built SynTauGen, a labeled synthetic Tau-PET generator for data augmentation and benchmarking.
+      - Proposed D3Recovery, a diffusion-driven framework that recovers inter-crystal scatter in Prism-PET, accepted as an oral at SNMMI 2026 (top 15% of abstracts).
+      - Co-authored the scanner-level study in Medical Physics 2026, which halves crystal localization error against center-of-gravity positioning.
+      - Proposed D3RecoveryMux for multiplexed readout, a spotlight at SNMMI 2026.
+    tags: [Diffusion Models, Flow Matching, Medical Imaging, Neuroscience]
+
+  - anchor: exp-boehringer
+    org: Boehringer Ingelheim
+    url: https://www.boehringer-ingelheim.com/us
+    logo: boehringer.png
+    initials: BI
+    type: industry
+    roles:
+      - title: Data Scientist (LLMs) Co-Op
+        dates: Aug 2025 – Jan 2026
+    summary: LLM and agentic AI tools for sustainability and clinical trials.
+    points:
+      - Built an agentic AI assistant for sustainability question answering.
+      - Built an amendment comparison tool for clinical trials.
+      - Applied image-to-text models, CLIP and LLM-based predictive modelling.
+    tags: [Large Language Models, AI Agents, RAG, Computer Vision]
+
+  - anchor: exp-utd
+    org: UT Dallas
+    unit: Intelligent Robotics and Vision Lab (IRVL)
+    url: https://labs.utdallas.edu/irvl/
+    logo: utd.png
+    initials: UTD
+    type: research
+    roles:
+      - title: Volunteer Research Assistant
+        dates: Apr 2024 – Aug 2025
+    summary: Learned autonomous exploration for indoor robots, advised by Dr. Yu Xiang.
+    outputs:
+      - name: IntelX
+        venue: arXiv 2026
+        url: https://irvlutd.github.io/IntelX/
+    points:
+      - Built IntelX, where one lightweight U-Net predicts the coverage gain of nearby goals in 8.1 ms and a structure-aware planner reaches 99% coverage on paths up to 20% shorter than the closest baselines.
+      - Built a FetchNav starter kit in NVIDIA Isaac Sim.
+    tags: [Robotics, Computer Vision, Vision-Language Models, Reinforcement Learning]
+
+  - anchor: exp-isn
+    org: ISN
+    url: https://www.isnetworld.com/en/
+    logo: isn.png
+    initials: ISN
+    type: industry
+    roles:
+      - title: Data Science (NLP) Intern
+        dates: Jun 2024 – Aug 2024
+    summary: Intelligent name matching with a BiLSTM-attention model.
+    metrics:
+      - { value: "98%", label: accuracy }
+      - { value: "75%", label: lower cost }
+      - { value: "50%", label: faster }
+      - { value: "3+", label: projects reuse it }
+    points:
+      - Built an intelligent name-matching model with a BiLSTM and attention.
+      - Reduced cost by 75% and sped matching up by 50%.
+      - Reached 98% accuracy, and the model was extended to 3+ projects.
+    tags: [NLP, Deep Learning, TensorFlow, SQL]
+
+  - anchor: exp-quantrium
+    org: Quantrium AI
+    url: https://www.quantrium.ai/
+    logo: quantrium.png
+    initials: Q
+    type: industry
+    roles:
+      - title: Machine Learning Engineer
+        dates: Jul 2021 – Jul 2023
+    summary: Led machine learning products at an AI startup for two years.
+    metrics:
+      - { value: "3", label: ML products led }
+      - { value: "50+", label: ML candidates interviewed }
+    points:
+      - Led the Intelligent Shelf Auditor team.
+      - Led the Bank Statements Analytics team.
+      - Led and built the Document Sender Identifier.
+      - Interviewed 50+ machine learning candidates.
+    tags: [Computer Vision, NLP, Leadership, Hiring]
+
+  - anchor: exp-mirrag
+    org: Mirrag AI
+    url: https://mirrag.in/
+    logo:
+    initials: M
+    type: industry
+    roles:
+      - title: AI Engineer
+        dates: Apr 2021 – Jun 2021
+    summary: Computer vision products at an AI startup.
+    points:
+      - Built a licence plate recognition product.
+      - Built an early fire detection product.
+    tags: [Computer Vision, Object Detection, OCR]
+
+  - anchor: exp-express
+    org: Express Analytics
+    url: https://www.expressanalytics.com/
+    logo: express-analytics.png
+    initials: EA
+    type: industry
+    roles:
+      - title: Data Science Intern
+        dates: Sep 2020 – Jan 2021
+    summary: NLP products and analytics.
+    points:
+      - Developed a multilingual sentiment analysis product.
+      - Researched fake review detection.
+      - Contributed to an analytics dashboard.
+    tags: [NLP, Machine Learning, SQL, Python]
+
+# Teaching, reviewing and talks, listed under the jobs
+service:
+  - kind: Teaching
+    title: Teaching Assistant, CS 3345 Data Structures and Algorithms
+    org: UT Dallas
+    when: Fall 2024, Spring 2025
+    detail: With Dr. Sridhar Alagar. Automated grading to save 50% of the time, and mentored 70+ students.
+  - kind: Reviewing
+    title: Reviewer, ICRA 2027
+  - kind: Talks
+    title: Lab talks on diffusion models and reinforcement learning in robotics
+    org: IRVL, UT Dallas
+
+education:
+  - anchor: edu-utd
+    degree: MS Computer Science
+    org: The University of Texas at Dallas
+    url: https://engineering.utdallas.edu/
+    logo: utd.png
+    dates: 2023 – May 2026
+    detail: Jonsson School Dean's Scholarship.
+  - anchor: edu-iitdh
+    degree: BTech Mechanical Engineering, minor in Machine Learning
+    org: IIT Dharwad
+    url: https://www.iitdh.ac.in/
+    logo: iitdh.png
+    dates: 2017 – 2021
+    detail: Thesis on a vision-based fruit sorting machine, published by Springer in 2022.
+    link: https://link.springer.com/chapter/10.1007/978-3-031-05767-0_2

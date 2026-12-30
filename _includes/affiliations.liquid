@@ -168,7 +168,12 @@
   </style>
   <div class="affiliations-track">
     {% for org in site.data.affiliations %}
-      <a class="affiliation" href="{{ org.url }}" target="_blank" rel="noopener">
+      {%- comment -%} anchors=true (Experience page) jumps to the card on the page instead {%- endcomment -%}
+      {%- if include.anchors and org.anchor -%}
+        <a class="affiliation" href="#{{ org.anchor }}" data-jump="{{ org.anchor }}">
+      {%- else -%}
+        <a class="affiliation" href="{{ org.url }}" target="_blank" rel="noopener">
+      {%- endif -%}
         <div class="affiliation-logo">
           {% if org.logo %}
             <img src="{{ org.logo | prepend: '/assets/img/affiliations/' | relative_url }}" alt="{{ org.name }} logo" loading="lazy">
